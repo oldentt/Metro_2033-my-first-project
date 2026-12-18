@@ -1,0 +1,21 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+ENV/
+
+# Python-кэш и скомпилированные файлы
+pycache/
+*.py[cod]
+*$py.class
+
+# Настройки IDE (PyCharm, VS Code)
+.idea/
+.vscode/
+
+# Файлы ОС
+.DS_Store
+Thumbs.db
+
+# Переменные окружения и секреты
+.env
